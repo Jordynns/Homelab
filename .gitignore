@@ -1,0 +1,14 @@
+# Terraform
+*.tfvars
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Secrets
+*.env
+secrets/
+*.key
+*.pem
+
+# Packer
+packer_cache/
